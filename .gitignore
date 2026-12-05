@@ -1,0 +1,39 @@
+
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled binaries and object files
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Debug and profiling files
+*.dSYM/
+*.prof
+*.gcda
+*.gcno
+
+# Database files generated during development
+*.db
+*.sqlite
+*.sqlite3
+*.wal
+*.shm
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*~
+
+# OS-specific files
+.DS_Store
+Thumbs.db
